@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+raw_data/
+feature_saves/
+model_saves/
+*.npy
+*.pt
+*.pkl
+*.zip
